@@ -1,3 +1,9 @@
+mx-apps (26.09.01mx25) mx; urgency=medium
+
+  * add mx-theme-colors
+
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Fri, 04 Sep 2026 18:42:41 -0400
+
 mx-apps (26.08.01mx25) mx; urgency=medium
 
   * add verify-iso-sig

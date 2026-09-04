@@ -21,6 +21,7 @@ if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remov
  mx-service-manager \
  mx-snapshot \
  mx-system-sounds \
+ mx-theme-colors \
  mx-tools \
  mx-tweak \
  mx-updater \

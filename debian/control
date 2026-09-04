@@ -28,6 +28,7 @@ Depends:
  mx-samba-config,
  mx-snapshot,
  mx-system-sounds,
+ mx-theme-colors,
  mx-tools,
  mx-tweak,
  mx-updater,
